@@ -8,6 +8,7 @@ Tenho experiência prática em desenvolvimento de sistemas web, APIs, integraç�
 
 | Projeto | O que você encontra |
 | --- | --- |
+| [PampaTime Lab — MCP e revisão humana](https://github.com/metafosfato/pampatime-lab) | Estudo de caso e demo independente de horários acadêmicos, com dados fictícios, React, TypeScript, SQLite, servidor MCP, detecção de conflitos e aprovação seletiva. |
 | [Ponte de Aprendizagem](https://github.com/metafosfato/recode-transforma-futuros-projeto-final) | Plataforma de oportunidades educacionais, com Java/Spring Boot, React, MySQL, testes e documentação de API. |
 | [Bot Discord — IA e busca vetorial](https://github.com/metafosfato/BotDiscord_OrdemParanormal) | Projeto em Python com integração Gemini, embeddings, Supabase/pgvector e separação entre domínio e adaptadores. |
 | [AgendaCity](https://github.com/metafosfato/AgendaCity-Entregavel) | Protótipo de gestão municipal de eventos em Next.js, TypeScript e Supabase, desenvolvido no contexto de um projeto em equipe com apoio de ferramentas de IA. |
